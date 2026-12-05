@@ -1,0 +1,17 @@
+{
+  "name": "ECO RADAR AZ — Ekoloji kəşfiyyat platforması",
+  "short_name": "ECO RADAR AZ",
+  "description": "Azərbaycanın sənaye xəritəsi, zavodların atmosferə tullantıları və canlı hava keyfiyyəti.",
+  "lang": "az",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d2230",
+  "theme_color": "#0d2230",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
